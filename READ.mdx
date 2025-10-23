@@ -1,0 +1,79 @@
+---
+title: "Power-UP"
+sidebar_label: "Power-UP Overview"
+description: "Monorepo architecture, components, and workflows for the PowerUP Retail POS App"
+icon: "rocket"
+tags:
+  - architecture
+  - shopify
+  - supabase
+  - pos
+  - devops
+  - powerup
+---
+
+<Info>
+🚀 **Power-UP** is a retail POS and Shopify-integrated platform built on Supabase.  
+This page demonstrates Mintlify’s formatting, component styling, and diagram rendering capabilities.
+</Info>
+
+---
+
+## 🔭 Overview
+
+This repository is a **monorepo** that contains all code for the PowerUP Retail POS App.
+
+<CardGroup>
+  <Card title="Postman Workspace" icon="beaker" href="https://powerup-1686.postman.co/workspace/25fcdd26-80d9-4310-8c99-28098bc01561/documentation/41407559-844e1b77-0d3c-470b-8597-e02304c8dd25">
+    API testing and webhook documentation.
+  </Card>
+
+  <Card title="DevOps Docs" icon="settings" href="./docs/devops.md">
+    Deployment, CI/CD, and infrastructure configuration.
+  </Card>
+
+  <Card title="Edge Functions" icon="cpu" href="./supabase/functions/">
+    Supabase edge logic for analytics and workflows.
+  </Card>
+
+  <Card title="Rewards System" icon="gift" href="./supabase/REWARDS_SYSTEM_OVERVIEW.md">
+    Overview of customer reward logic and incentives.
+  </Card>
+</CardGroup>
+
+---
+
+## 🧩 Components
+
+<CardGroup>
+  <Card title="Supabase" icon="database" href="./supabase/README.md">
+    Handles **authentication**, **database**, and **edge functions** logic.
+  </Card>
+
+  <Card title="Shopify Embedded App" icon="store">
+    Manages merchant-facing workflows inside Shopify Admin and POS.
+  </Card>
+
+  <Card title="POS Extensions" icon="touch_app">
+    Provides staff with easy form-based data collection and task entry.
+  </Card>
+</CardGroup>
+
+---
+
+## ✨ Processes
+
+<Info>
+💡 **Shopify Webhook Processing**  
+Shopify webhooks flow through a message queue (**pgmq**), processed by **Supabase Edge Functions**, and stored in the database.
+</Info>
+
+<ul>
+  <li><a href="supabase/docs/workflows/process_queue.md#overview">🧭 Process Queue Overview</a></li>
+  <li><a href="supabase/docs/workflows/process_queue.md#configuration">⚙️ Process Queue Configuration</a></li>
+  <li><a href="supabase/docs/workflows/process_queue.md#workflow-diagram">📈 Process Queue Workflow Diagram</a></li>
+</ul>
+
+<Note>
+🧠 These processes demonstrate how Power-UP integrates Shopify webhooks, Supabase functions, and analytics — the foundation for event-driven workflows.
+</Note>
